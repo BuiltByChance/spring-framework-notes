@@ -1,0 +1,4 @@
+CREATE TABLE stock (sku VARCHAR(40) PRIMARY KEY, available INTEGER NOT NULL);
+CREATE TABLE orders (id INTEGER PRIMARY KEY, quantity INTEGER NOT NULL);
+CREATE TABLE audit_log (order_id INTEGER PRIMARY KEY);
+INSERT INTO stock (sku, available) VALUES ('pen', 3);
